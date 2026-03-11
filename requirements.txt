@@ -222,7 +222,7 @@ toml==0.10.2
 tomli==2.0.2
 tomlkit==0.13.2
 torch==2.5.1
-tornado==6.4.1
+tornado==6.5.5
 tqdm==4.67.1
 transformers==4.46.0
 trio==0.27.0
