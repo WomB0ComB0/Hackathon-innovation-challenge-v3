@@ -91,7 +91,7 @@ kiwisolver==1.4.7
 kubernetes==31.0.0
 langchain==0.3.9
 langchain-community==0.3.9
-langchain-core==0.3.21
+langchain-core==1.2.22
 langchain-groq==0.2.1
 langchain-huggingface==0.1.2
 langchain-text-splitters==0.3.2
