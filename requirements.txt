@@ -120,7 +120,7 @@ networkx==3.4.2
 nh3==0.2.18
 numpy==1.26.4
 oauthlib==3.2.2
-onnx==1.17.0
+onnx==1.21.0rc1
 onnxruntime==1.19.2
 openai==1.55.1
 opentelemetry-api==1.28.2
