@@ -160,7 +160,7 @@ pydantic_core==2.23.4
 pydeck==0.9.1
 pyee==11.1.1
 Pygments==2.18.0
-PyJWT==2.10.0
+PyJWT==2.12.0
 pyodbc==5.2.0
 pyparsing==3.2.0
 PyPika==0.48.9
