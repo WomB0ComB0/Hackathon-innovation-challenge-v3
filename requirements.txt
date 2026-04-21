@@ -171,7 +171,7 @@ pyreadline3==3.5.4
 PySocks==1.7.1
 python-dateutil==2.9.0.post0
 python-docx==1.1.2
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 python-engineio==4.10.1
 python-multipart==0.0.17
 python-socketio==5.11.4
